@@ -117,6 +117,17 @@ Next service: 12308 departing at 16:30
 - **Live Train API Integration:** Replace simulated DynamoDB delay updates with a live rail status API.
 - **Frontend Dashboard:** Add an AWS Amplify web interface so travelers can enter their trips directly instead of adding items in the DynamoDB console.
 
+---
+
+## AI Tools Used
+
+- **ChatGPT:** Used for AWS configuration guidance.
+
+---
+
+## AWS Free Tier
+
+Built and deployed entirely within the **AWS Free Tier** in `ap-southeast-2` (Sydney) using EventBridge Scheduler, Lambda, DynamoDB, SNS, and SQS.
 
 
 
